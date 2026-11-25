@@ -1,0 +1,30 @@
+{
+ "date": "2026-11-26",
+ "story_1": {
+  "image_url": "https://raw.githubusercontent.com/NutraVie/nutravie-instagram/main/2026-11-26/story_1.jpg"
+ },
+ "post": {
+  "image_url": "https://raw.githubusercontent.com/NutraVie/nutravie-instagram/main/2026-11-26/post.jpg",
+  "caption": "Le soir, ta peau a son propre soin 🌙\n\nNotre crème de nuit associe rétinol, acide hyaluronique, peptides, vitamine E, beurre de karité et huile de jojoba.\n\n✔️ À appliquer le soir, sur une peau propre et bien sèche\n✔️ Peau sensible : 1 soir sur 2 la première semaine\n✔️ Protection solaire indispensable le lendemain matin\n\n⚠️ Enceinte ou allaitante : pas de rétinol. Demande l'avis de ton médecin.\n\n50 ml · 85 dh · livraison 35 dh partout au Maroc. Lien en bio ou WhatsApp.\n\n#cremedenuit #retinol #skincaremaroc #soinvisage #nutravie"
+ },
+ "story_2": {
+  "image_url": "https://raw.githubusercontent.com/NutraVie/nutravie-instagram/main/2026-11-26/story_2.jpg"
+ },
+ "carousel": {
+  "image_urls": [
+   "https://raw.githubusercontent.com/NutraVie/nutravie-instagram/main/2026-11-26/carrousel_01.jpg",
+   "https://raw.githubusercontent.com/NutraVie/nutravie-instagram/main/2026-11-26/carrousel_02.jpg",
+   "https://raw.githubusercontent.com/NutraVie/nutravie-instagram/main/2026-11-26/carrousel_03.jpg",
+   "https://raw.githubusercontent.com/NutraVie/nutravie-instagram/main/2026-11-26/carrousel_04.jpg",
+   "https://raw.githubusercontent.com/NutraVie/nutravie-instagram/main/2026-11-26/carrousel_05.jpg",
+   "https://raw.githubusercontent.com/NutraVie/nutravie-instagram/main/2026-11-26/carrousel_06.jpg",
+   "https://raw.githubusercontent.com/NutraVie/nutravie-instagram/main/2026-11-26/carrousel_07.jpg"
+  ],
+  "caption": "",
+  "published": true,
+  "note": "publié manuellement le 2026-11-25 (test)"
+ },
+ "story_3": {
+  "image_url": "https://raw.githubusercontent.com/NutraVie/nutravie-instagram/main/2026-11-26/story_3.jpg"
+ }
+}
